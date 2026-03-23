@@ -1,0 +1,72 @@
+set(SLM_FILEMANAGER_CORE_SOURCES
+    src/apps/filemanager/filemanagerapi.cpp
+    src/apps/filemanager/filemanagerapi_open.cpp
+    src/apps/filemanager/filemanagerapi_archive.cpp
+    src/apps/filemanager/filemanagerapi_favorites.cpp
+    src/apps/filemanager/filemanagerapi_watch.cpp
+    src/apps/filemanager/filemanagerapi_thumbnail.cpp
+    src/apps/filemanager/filemanagerapi_batch.cpp
+    src/apps/filemanager/filemanagerapi_recent.cpp
+    src/apps/filemanager/filemanagerapi_openwith.cpp
+    src/apps/filemanager/filemanagerapi_slmactions.cpp
+    src/apps/filemanager/filemanagerapi_storage.cpp
+    src/apps/filemanager/filemanagerapi_fs.cpp
+    src/apps/filemanager/filemanagerapi_listing.cpp
+    src/apps/filemanager/filemanagerapi_io.cpp
+    src/apps/filemanager/filemanagerapi_metadata.cpp
+    src/apps/filemanager/filemanagerapi_portal.cpp
+    src/apps/filemanager/filemanagerapi_daemon_transfer.cpp
+    src/apps/filemanager/filemanagerapi_daemon_state.cpp
+    src/apps/filemanager/filemanagerapi_daemon_remove.cpp
+    src/apps/filemanager/filemanagerapi_daemon_emptytrash.cpp
+    src/apps/filemanager/filemanagerapi_daemon_control.cpp
+    src/apps/filemanager/filemanagerapi_daemon_recovery_state.cpp
+    src/apps/filemanager/filemanagerapi_daemon_recovery_signals.cpp
+    src/apps/filemanager/filemanagerapi_batch_control.cpp
+    src/apps/filemanager/filemanagermodel.cpp
+    src/apps/filemanager/filemanagermodelfactory.cpp
+
+    src/apps/filemanager/ops/fileoperationsmanager.cpp
+    src/apps/filemanager/ops/fileoperationsservice.cpp
+    src/apps/filemanager/ops/globalprogresscenter.cpp
+
+    metadataindexserver.cpp
+
+    src/core/actions/slmactioncondition.cpp
+    src/core/actions/slmactiondiscovery.cpp
+    src/core/actions/slmactionregistry.cpp
+    src/core/actions/slmactiontypes.cpp
+    src/core/actions/slmdesktopactionparser.cpp
+    src/core/actions/framework/acl/slmacllexer.cpp
+    src/core/actions/framework/acl/slmaclparser.cpp
+    src/core/actions/framework/slmactioncachelayer.cpp
+    src/core/actions/framework/slmactionframework.cpp
+    src/core/actions/framework/slmactioninvoker.cpp
+    src/core/actions/framework/slmactionregistryindex.cpp
+    src/core/actions/framework/slmcachemanager.cpp
+    src/core/actions/framework/slmcapabilitybuilders.cpp
+    src/core/actions/framework/slmcapabilityresolverlayer.cpp
+    src/core/actions/framework/slmdesktopentryparsermodule.cpp
+    src/core/actions/framework/slmdesktopentryscanner.cpp
+    src/core/actions/framework/slmgrouptreebuilder.cpp
+    src/core/actions/framework/slmmetadataparser.cpp
+
+    src/core/permissions/AccessContext.cpp
+    src/core/permissions/AuditLogger.cpp
+    src/core/permissions/CallerIdentity.cpp
+    src/core/permissions/Capability.cpp
+    src/core/permissions/DBusSecurityGuard.cpp
+    src/core/permissions/PermissionBroker.cpp
+    src/core/permissions/PermissionStore.cpp
+    src/core/permissions/PolicyDecision.cpp
+    src/core/permissions/PolicyEngine.cpp
+    src/core/permissions/SensitiveContentPolicy.cpp
+    src/core/permissions/TrustResolver.cpp
+
+)
+
+set(SLM_FILEMANAGER_CORE_HEADERS
+    src/apps/filemanager/include/filemanagerapi.h
+    src/apps/filemanager/include/filemanagermodel.h
+    src/apps/filemanager/include/filemanagermodelfactory.h
+)
